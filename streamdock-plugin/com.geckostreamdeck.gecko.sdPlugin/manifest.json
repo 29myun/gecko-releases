@@ -1,0 +1,73 @@
+{
+  "SDKVersion": 2,
+  "Name": "Gecko",
+  "Author": "Gecko",
+  "Description": "Hands-free control: connect Gecko's camera-based gesture and facial-expression triggers to your Stream Dock. Fire Gecko functions from keys, arm or disarm triggers, and get on-key feedback when Gecko detects a gesture or expression.",
+  "URL": "https://geckostreamdeck.com",
+  "Version": "0.1.0",
+  "Icon": "images/pluginIcon",
+  "Category": "Gecko",
+  "CategoryIcon": "images/categoryIcon",
+  "CodePath": "plugin/app.html",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "2.9"
+  },
+  "Actions": [
+    {
+      "UUID": "com.geckostreamdeck.gecko.gesture",
+      "Name": "Gesture Trigger",
+      "Tooltip": "Bind a Gecko camera gesture to this key. Press the key to run the gesture's Gecko function manually; the key lights up whenever Gecko detects the gesture.",
+      "Icon": "images/gestureIcon",
+      "PropertyInspectorPath": "propertyinspector/inspector.html",
+      "SupportedInMultiActions": true,
+      "States": [
+        {
+          "Image": "images/gestureKey",
+          "TitleAlignment": "bottom"
+        }
+      ]
+    },
+    {
+      "UUID": "com.geckostreamdeck.gecko.expression",
+      "Name": "Expression Trigger",
+      "Tooltip": "Bind a Gecko facial-expression trigger to this key. Press the key to run the expression's Gecko function manually; the key lights up whenever Gecko detects the expression.",
+      "Icon": "images/expressionIcon",
+      "PropertyInspectorPath": "propertyinspector/inspector.html",
+      "SupportedInMultiActions": true,
+      "States": [
+        {
+          "Image": "images/expressionKey",
+          "TitleAlignment": "bottom"
+        }
+      ]
+    },
+    {
+      "UUID": "com.geckostreamdeck.gecko.toggle",
+      "Name": "Detection On/Off",
+      "Tooltip": "Toggle Gecko's camera detection globally. Use this key to pause or resume all gesture and expression recognition.",
+      "Icon": "images/toggleIcon",
+      "PropertyInspectorPath": "propertyinspector/inspector.html",
+      "SupportedInMultiActions": true,
+      "States": [
+        {
+          "Image": "images/toggleOnKey",
+          "TitleAlignment": "bottom"
+        },
+        {
+          "Image": "images/toggleOffKey",
+          "TitleAlignment": "bottom"
+        }
+      ]
+    }
+  ]
+}

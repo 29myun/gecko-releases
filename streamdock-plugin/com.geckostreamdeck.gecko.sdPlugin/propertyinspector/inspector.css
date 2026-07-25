@@ -1,0 +1,95 @@
+/* Styling matched to the Stream Dock / Stream Deck property inspector look. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #2d2d2d;
+  color: #d8d8d8;
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 9pt;
+}
+
+.sdpi-wrapper {
+  padding: 6px 10px;
+}
+
+.sdpi-item {
+  display: flex;
+  align-items: center;
+  margin: 6px 0;
+  min-height: 26px;
+}
+
+.sdpi-item-label {
+  width: 94px;
+  flex-shrink: 0;
+  text-align: right;
+  padding-right: 8px;
+  color: #969696;
+}
+
+.sdpi-item-value {
+  flex-grow: 1;
+}
+
+select.sdpi-item-value,
+input[type="text"].sdpi-item-value,
+input[type="number"].sdpi-item-value {
+  background: #3d3d3d;
+  color: #d8d8d8;
+  border: 1px solid #262626;
+  border-radius: 4px;
+  padding: 4px 6px;
+  min-width: 0;
+}
+
+button.sdpi-item-value {
+  background: #3d3d3d;
+  color: #d8d8d8;
+  border: 1px solid #262626;
+  border-radius: 4px;
+  padding: 4px 12px;
+  cursor: pointer;
+  flex-grow: 0;
+}
+
+button.sdpi-item-value:hover {
+  background: #4a4a4a;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 9px;
+  font-size: 8pt;
+}
+
+.badge-on {
+  background: #1d4a24;
+  color: #7fd08a;
+}
+
+.badge-off {
+  background: #4a1d1d;
+  color: #d08a7f;
+}
+
+.advanced {
+  margin-top: 10px;
+  border-top: 1px solid #3d3d3d;
+  padding-top: 6px;
+}
+
+.advanced summary {
+  color: #969696;
+  cursor: pointer;
+  margin-bottom: 4px;
+}
+
+.hint {
+  color: #7a7a7a;
+  margin: 6px 0 0 102px;
+}
+
+label {
+  margin-left: 4px;
+}

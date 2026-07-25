@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Gecko settings</title>
+  <link rel="stylesheet" href="inspector.css" />
+</head>
+<body>
+  <div class="sdpi-wrapper">
+    <div id="connectionRow" class="sdpi-item">
+      <div class="sdpi-item-label">Gecko</div>
+      <div class="sdpi-item-value">
+        <span id="connectionState" class="badge badge-off">Not connected</span>
+      </div>
+    </div>
+
+    <div id="triggerRow" class="sdpi-item" hidden>
+      <div class="sdpi-item-label" id="triggerLabel">Trigger</div>
+      <select class="sdpi-item-value" id="triggerSelect">
+        <option value="">— select —</option>
+      </select>
+    </div>
+
+    <div id="armRow" class="sdpi-item" hidden>
+      <div class="sdpi-item-label">Camera detection</div>
+      <div class="sdpi-item-value">
+        <input type="checkbox" id="armCheckbox" checked />
+        <label for="armCheckbox">Trigger fires when detected on camera</label>
+      </div>
+    </div>
+
+    <div class="sdpi-item">
+      <div class="sdpi-item-label">Key title</div>
+      <input class="sdpi-item-value" type="text" id="titleInput"
+             placeholder="Leave empty to show the trigger name" />
+    </div>
+
+    <details class="advanced">
+      <summary>Gecko connection</summary>
+      <div class="sdpi-item">
+        <div class="sdpi-item-label">Host</div>
+        <input class="sdpi-item-value" type="text" id="hostInput" value="127.0.0.1" />
+      </div>
+      <div class="sdpi-item">
+        <div class="sdpi-item-label">Port</div>
+        <input class="sdpi-item-value" type="number" id="portInput" value="34117" />
+      </div>
+      <div class="sdpi-item">
+        <div class="sdpi-item-label"></div>
+        <button class="sdpi-item-value" id="applyEndpoint">Apply</button>
+      </div>
+      <p class="hint">
+        Gecko must be running on this computer with its Stream Dock bridge
+        enabled (Gecko &gt; Settings &gt; Integrations).
+      </p>
+    </details>
+  </div>
+
+  <script src="inspector.js"></script>
+</body>
+</html>
